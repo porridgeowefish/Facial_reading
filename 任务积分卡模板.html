@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人物积分卡模板</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        h1, h2, h3 {
+            text-align: center;
+            color: #111;
+        }
+        h1 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            margin-bottom: 30px;
+        }
+        th, td {
+            border: 1px solid #aaa;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #f2f2f2;
+        }
+        td:first-child {
+            text-align: left;
+            font-weight: bold;
+        }
+        .left-align {
+            text-align: left;
+        }
+        .input-area {
+            width: 98%;
+            height: 80px;
+            margin-top: 10px;
+            padding: 5px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        .section-title {
+            background-color: #e9e9e9;
+            padding: 8px;
+            font-weight: bold;
+            margin-top: 30px;
+        }
+        .radio-group label {
+            margin-right: 15px;
+        }
+        .small-print {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>[练习] 照片案例 (使用人物积分卡)</h1>
+    <h2>人物积分卡</h2>
+    <h3>读心识人专用</h3>
+
+    <!-- 表一 -->
+    <div class="section-title">表一：识别核心情绪，请在正确的选项上打圈。</div>
+    <table>
+        <thead>
+            <tr>
+                <th>核心情绪</th>
+                <th>右脸 (社交形象)</th>
+                <th>左脸 (真实性格)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>悲伤 Sadness</td>
+                <td class="radio-group">
+                    <label><input type="radio" name="sadness_social" value="none"> 无</label>
+                    <label><input type="radio" name="sadness_social" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="sadness_social" value="strong"> 强</label>
+                </td>
+                <td class="radio-group">
+                    <label><input type="radio" name="sadness_real" value="none"> 无</label>
+                    <label><input type="radio" name="sadness_real" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="sadness_real" value="strong"> 强</label>
+                </td>
+            </tr>
+            <tr>
+                <td>愤怒 Anger</td>
+                <td class="radio-group">
+                    <label><input type="radio" name="anger_social" value="none"> 无</label>
+                    <label><input type="radio" name="anger_social" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="anger_social" value="strong"> 强</label>
+                </td>
+                <td class="radio-group">
+                    <label><input type="radio" name="anger_real" value="none"> 无</label>
+                    <label><input type="radio" name="anger_real" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="anger_real" value="strong"> 强</label>
+                </td>
+            </tr>
+            <tr>
+                <td>恶心 Disgust</td>
+                <td class="radio-group">
+                    <label><input type="radio" name="disgust_social" value="none"> 无</label>
+                    <label><input type="radio" name="disgust_social" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="disgust_social" value="strong"> 强</label>
+                </td>
+                <td class="radio-group">
+                    <label><input type="radio" name="disgust_real" value="none"> 无</label>
+                    <label><input type="radio" name="disgust_real" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="disgust_real" value="strong"> 强</label>
+                </td>
+            </tr>
+            <tr>
+                <td>恐惧 Fear</td>
+                <td class="radio-group">
+                    <label><input type="radio" name="fear_social" value="none"> 无</label>
+                    <label><input type="radio" name="fear_social" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="fear_social" value="strong"> 强</label>
+                </td>
+                <td class="radio-group">
+                    <label><input type="radio" name="fear_real" value="none"> 无</label>
+                    <label><input type="radio" name="fear_real" value="general"> 弱/一般</label>
+                    <label><input type="radio" name="fear_real" value="strong"> 强</label>
+                </td>
+            </tr>
+            <tr>
+                <td>最强的情绪是</td>
+                <td>填写情绪A: <input type="text" style="width: 100px;"></td>
+                <td>填写情绪B: <input type="text" style="width: 100px;"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="section-title">解读文字描述：</div>
+    <textarea class="input-area" placeholder="在此处填写解读文字..."></textarea>
+    <div class="small-print">
+        *没有列出快乐的情绪，是因为长期情绪中的快乐是满足，属于更加细分的19种情绪中的一种，超出了课程大纲；没有列出惊讶的情绪，是因为惊讶是短期情绪，不是长期情绪；没有列出蔑视的情绪，因为长期情绪中的蔑视常常表现为自负，而自负也是属于更加细分的19种情绪中的一种。
+    </div>
+
+    <!-- 表二 -->
+    <div class="section-title">表二：识别其他性格特征。请在正确的选项上打圈，并在相应解读下划线。</div>
+    <table>
+        <thead>
+            <tr>
+                <th>脸部各部分</th>
+                <th>打分</th>
+                <th>解读</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>嘴唇厚度</td>
+                <td class="left-align radio-group">
+                    <label><input type="radio" name="lips" value="thin"> 薄</label><br>
+                    <label><input type="radio" name="lips" value="thick"> 厚</label><br>
+                    <label><input type="radio" name="lips" value="general"> 一般</label>
+                </td>
+                <td class="left-align">
+                    N/A <br>
+                    讲情义，两性关系中有情趣 <br>
+                    N/A
+                </td>
+            </tr>
+            <tr>
+                <td>左嘴角是否下压</td>
+                <td class="left-align radio-group">
+                    <label><input type="radio" name="left_mouth" value="yes"> 是</label><br>
+                    <label><input type="radio" name="left_mouth" value="no"> 否</label>
+                </td>
+                <td class="left-align">
+                    真实性格中情绪压抑 <br>
+                    社交中表现情绪压抑
+                </td>
+            </tr>
+            <tr>
+                <td>右嘴角是否下压</td>
+                <td class="left-align radio-group">
+                    <label><input type="radio" name="right_mouth" value="yes"> 是</label><br>
+                    <label><input type="radio" name="right_mouth" value="no"> 否</label>
+                </td>
+                <td class="left-align">
+                    真实性格中情绪没有压抑 <br>
+                    社交中表现情绪压抑
+                </td>
+            </tr>
+             <tr>
+                <td>上嘴唇是否体现恶心</td>
+                <td class="left-align radio-group">
+                    <label><input type="radio" name="upper_lip" value="yes"> 是</label><br>
+                    <label><input type="radio" name="upper_lip" value="no"> 否</label>
+                </td>
+                <td class="left-align">
+                    社交时建立情绪不压抑的形象 <br>
+                    看不起很多人和事
+                </td>
+            </tr>
+             <tr>
+                <td>情绪</td>
+                <td class="left-align radio-group">
+                    <label><input type="radio" name="emotion_status" value="yes"> 是</label><br>
+                    <label><input type="radio" name="emotion_status" value="no"> 否</label>
+                </td>
+                <td class="left-align">N/A</td>
+            </tr>
+             <tr>
+                <td>眼睛深度</td>
+                <td class="left-align radio-group">
+                    <label><input type="radio" name="eye_depth" value="1"> 1度</label><br><br>
+                    <label><input type="radio" name="eye_depth" value="2"> 2度</label><br><br>
+                    <label><input type="radio" name="eye_depth" value="3"> 3度及以上</label>
+                </td>
+                <td class="left-align">
+                    不关心他人的感受，缺乏同情心，不负责任，易怒，有攻击性，不会为自己犯的错误内疚，不能从错误中学习，不在乎和家人的关系，不在乎任何星际关系。对自己成长没兴趣。<br><hr>
+                    只关心家人和最好的朋友，对陌生人不关心，没有社会责任感，愿意为了家人利益而损害他人的利益。对自己成长没兴趣。<br><hr>
+                    认为自己是社会的一份子，同情他人的遭遇，愿意为他人为社会做贡献。追求自我成长。
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="section-title">解读文字总结：请把表一最后行的解读文字和表二中划线的蓝色解读文字集中放在一起。</div>
+    <textarea class="input-area" placeholder="在此处汇总最终的解读文字..."></textarea>
+
+</body>
+</html>
